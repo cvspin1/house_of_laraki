@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>House of Laraki — Location de voitures à Casablanca</title>
+<meta name="description" content="House of Laraki : location de voitures à Casablanca, livraison partout au Maroc et à l'aéroport, service 24h/24. Réservation sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" id="brand" href="#top"><span>HOUSE OF <b>LARAKI</b></span></a>
+  <nav><a href="#fleet" data-i18n="nav_fleet"></a><a href="#why" data-i18n="nav_why"></a><a href="#faq" data-i18n="nav_faq"></a><a href="#where" data-i18n="nav_contact"></a></nav>
+  <div class="lang" id="lang" role="group" aria-label="Language"></div>
+  <a class="btn sm" href="#book" data-i18n="book_cta"></a>
+</header>
+<main id="top">
+  <section class="hero" id="hero">
+    <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+    <svg class="frame" aria-hidden="true"><rect pathLength="1"/></svg>
+    <div class="hero-in">
+      <p class="eyebrow" id="eyebrow"></p>
+      <h1 id="h1" aria-label="House of Laraki"></h1>
+      <p class="script" id="script"></p>
+      <p class="lead" data-i18n="lead"></p>
+      <div class="ctas"><a class="btn" href="#book" data-i18n="cta_book"></a><a class="btn ghost" href="#fleet" data-i18n="cta_fleet"></a></div>
+      <ul class="trust"><li data-i18n="tr1"></li><li data-i18n="tr2"></li><li data-i18n="tr3"></li></ul>
+    </div>
+  </section>
+  <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+  <section id="why" class="wrap">
+    <p class="kicker rv">Confort · Sécurité · Élégance</p>
+    <h2 class="rv" data-i18n="why_title"></h2><p class="sub rv" data-i18n="why_sub"></p>
+    <div class="values">
+      <div class="rv"><svg viewBox="0 0 48 48"><path d="M8 30V22q0-8 8-8h16q8 0 8 8v8M6 30h36v6H6zM12 36v4M36 36v4"/></svg><b data-i18n="w1"></b><span data-i18n="w1d"></span></div>
+      <div class="rv"><svg viewBox="0 0 48 48"><path d="M24 5l14 5v11q0 12-14 20Q10 33 10 21V10z"/><path d="M17 23l5 5 9-10"/></svg><b data-i18n="w2"></b><span data-i18n="w2d"></span></div>
+      <div class="rv"><svg viewBox="0 0 48 48"><path d="M6 34l4-18 9 8 5-14 5 14 9-8 4 18z"/><path d="M8 40h32"/></svg><b data-i18n="w3"></b><span data-i18n="w3d"></span></div>
+      <div class="rv"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 4"/></svg><b data-i18n="w4"></b><span data-i18n="w4d"></span></div>
+    </div>
+  </section>
+
+  <section id="fleet" class="wrap">
+    <p class="kicker rv">House of Laraki</p>
+    <h2 class="rv" data-i18n="fleet_title"></h2><p class="sub rv" data-i18n="fleet_sub"></p>
+    <div class="chips" id="chips" role="group" aria-label="Category"></div>
+    <div class="grid" id="cars"></div>
+  </section>
+
+  <section id="book" class="wrap">
+    <form id="form" class="card form rv" novalidate>
+      <h2 data-i18n="book_title"></h2>
+      <label><span data-i18n="name"></span><input name="name" required autocomplete="name"></label>
+      <label><span data-i18n="phone"></span><input name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="+212 6…"></label>
+      <label><span data-i18n="car"></span><select name="car" id="car" required></select></label>
+      <label><span data-i18n="pickup"></span><select name="loc" id="loc"></select></label>
+      <div class="two"><label><span data-i18n="from"></span><input name="from" id="from" type="date" required></label><label><span data-i18n="to"></span><input name="to" id="to" type="date" required></label></div>
+      <label class="check"><input type="checkbox" id="ok" required><span id="okText"></span></label>
+      <dl class="sum" aria-live="polite" id="sum"></dl>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button class="btn big" type="submit" data-i18n="send"></button>
+      <p class="small" id="note"></p>
+    </form>
+  </section>
+
+  <section class="wrap two-col">
+    <div class="rv"><h2 data-i18n="terms_title"></h2><ul class="terms" id="termList"></ul></div>
+    <div class="rv" id="faq"><h2 data-i18n="faq_title"></h2><div id="faqList"></div></div>
+  </section>
+
+  <section id="where" class="wrap">
+    <div class="loc rv"><div><h2 data-i18n="loc_title"></h2><p data-i18n="loc_text"></p><p class="tel"><a id="telLink"></a></p></div>
+      <div class="acts"><a class="btn" id="mapBtn" target="_blank" rel="noopener" data-i18n="map_btn"></a><a class="btn ghost" id="dirBtn" target="_blank" rel="noopener" data-i18n="dir_btn"></a><a class="btn ghost" id="igBtn" target="_blank" rel="noopener" data-i18n="ig_btn"></a></div></div>
+  </section>
+</main>
+<footer class="foot"><span id="fName"></span><span data-i18n="footer"></span><a id="fWa" target="_blank" rel="noopener"></a><a id="fIg" target="_blank" rel="noopener">Instagram</a></footer>
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4z"/></svg></a>
+<script src="src/data/agencyConfig.js"></script>
+<script src="src/data/i18n.js"></script>
+<script src="src/services/leads.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
